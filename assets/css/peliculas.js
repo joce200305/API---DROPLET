@@ -1,0 +1,136 @@
+import { StyleSheet } from 'react-native';
+
+const estilos = StyleSheet.create({
+  contenedor: {
+    flex: 1,
+    backgroundColor: '#141414',
+  },
+  tituloCategoria: {
+    fontSize: 28,
+    fontWeight: 'bold',
+    textAlign: 'center',
+    marginVertical: 25,
+    color: '#ffffff',
+    textShadowColor: 'rgba(0, 0, 0, 0.8)',
+    textShadowOffset: { width: 2, height: 2 },
+    textShadowRadius: 5,
+    letterSpacing: 1,
+  },
+  lista: {
+    flex: 1,
+    paddingHorizontal: 20,
+  },
+  tarjeta: {
+    backgroundColor: 'rgba(45, 45, 45, 0.9)',
+    borderRadius: 12,
+    marginBottom: 20,
+    padding: 0,
+    overflow: 'hidden',
+    flexDirection: 'row',
+    shadowColor: '#000',
+    shadowOffset: {
+      width: 0,
+      height: 6,
+    },
+    shadowOpacity: 0.5,
+    shadowRadius: 8,
+    elevation: 10,
+    borderWidth: 1,
+    borderColor: 'rgba(255, 255, 255, 0.1)',
+  },
+imagen: {
+  width: 110,
+  height: 160,
+  borderRadius: 0,
+  marginRight: 0,
+  resizeMode: 'cover', 
+},
+  info: {
+    flex: 1,
+    padding: 20,
+    justifyContent: 'center',
+  },
+  tituloPelicula: {
+    fontSize: 20,
+    fontWeight: 'bold',
+    color: '#ffffff',
+    marginBottom: 12,
+    letterSpacing: 0.5,
+    textShadowColor: 'rgba(0, 0, 0, 0.8)',
+    textShadowOffset: { width: 1, height: 1 },
+    textShadowRadius: 3,
+  },
+  detalle: {
+    fontSize: 15,
+    color: '#b3b3b3',
+    marginBottom: 6,
+    fontWeight: '500',
+  },
+  calificacion: {
+    fontSize: 18,
+    fontWeight: 'bold',
+    color: '#e50914',
+    marginTop: 12,
+    textShadowColor: 'rgba(0, 0, 0, 0.8)',
+    textShadowOffset: { width: 1, height: 1 },
+    textShadowRadius: 3,
+  },
+  etiqueta: {
+    backgroundColor: '#e50914',
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 6,
+    alignSelf: 'flex-start',
+    marginBottom: 8,
+  },
+  textoEtiqueta: {
+    color: '#ffffff',
+    fontSize: 12,
+    fontWeight: 'bold',
+    letterSpacing: 0.5,
+  },
+  // Agrega estos estilos a tu archivo peliculas.js
+header: {
+  flexDirection: 'row',
+  justifyContent: 'space-between',
+  alignItems: 'center',
+  marginBottom: 20,
+},
+botonAgregar: {
+  backgroundColor: '#dc3545',
+  paddingHorizontal: 15,
+  paddingVertical: 8,
+  borderRadius: 8,
+},
+textoBotonAgregar: {
+  color: '#fff',
+  fontWeight: 'bold',
+},
+botonesAccion: {
+  flexDirection: 'row',
+  marginTop: 10,
+  gap: 10,
+},
+botonEditar: {
+  backgroundColor: '#dc3545',
+  paddingHorizontal: 12,
+  paddingVertical: 6,
+  borderRadius: 6,
+  flex: 1,
+},
+botonEliminar: {
+  backgroundColor: '#dc3545',
+  paddingHorizontal: 12,
+  paddingVertical: 6,
+  borderRadius: 6,
+  flex: 1,
+},
+textoBoton: {
+  color: '#fff',
+  textAlign: 'center',
+  fontSize: 12,
+  fontWeight: 'bold',
+},
+});
+
+export default estilos;
